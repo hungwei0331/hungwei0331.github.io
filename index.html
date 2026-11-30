@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>天氣輕鬆查 — 支援與隱私權政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b1c36;
+      --card: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #eaf4ff;
+        --card: rgba(255, 255, 255, 0.85);
+        --border: rgba(2, 132, 199, 0.18);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", sans-serif;
+      background: linear-gradient(160deg, var(--bg), #13315c);
+      min-height: 100vh;
+      color: var(--text);
+      padding: 32px 16px;
+      line-height: 1.65;
+    }
+    @media (prefers-color-scheme: light) {
+      body { background: linear-gradient(160deg, #dff0ff, #f5faff); }
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      display: grid;
+      gap: 16px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      backdrop-filter: blur(12px);
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; }
+    h2 { margin: 0 0 10px; font-size: 1.1rem; }
+    p, li { margin: 0 0 8px; color: var(--muted); }
+    ul { margin: 0; padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <h1>天氣輕鬆查</h1>
+      <p>專為台灣設計的即時氣象與空氣品質查詢 App，涵蓋全台 368 個鄉鎮市區。</p>
+      <ul>
+        <li>鄰近測站即時觀測、未來 72 小時逐時與一週天氣預報</li>
+        <li>環境部即時空氣品質（AQI、PM2.5）連動查詢與氣象圖資瀏覽</li>
+        <li>自訂最愛鄉鎮、iPhone / iPad 跨裝置自適應版面與桌面小工具</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>技術支援與意見反饋（Support）</h2>
+      <p>如在使用過程中遇到任何問題、資料顯示異常或功能建議，歡迎來信聯繫：</p>
+      <p>聯絡信箱：<a href="mailto:sfnevo@gmail.com">sfnevo@gmail.com</a></p>
+    </section>
+
+    <section>
+      <h2>隱私權政策（Privacy Policy）</h2>
+      <ul>
+        <li><strong>位置資訊保護：</strong>定位座標僅在您的裝置本機端進行離線鄉鎮市區比對，不會傳送或儲存於開發者伺服器。</li>
+        <li><strong>廣告與追蹤授權：</strong>本 App 使用 Google AdMob 顯示橫幅廣告。系統僅會在您透過 iOS App Tracking Transparency（ATT）明確授權後使用廣告識別碼（IDFA）；若拒絕追蹤仍可正常使用所有氣象功能。</li>
+        <li><strong>穩定性診斷：</strong>本 App 使用 Firebase Crashlytics 收集匿名當機診斷資訊，以持續改善穩定性。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>政府公開資料來源</h2>
+      <ul>
+        <li>交通部中央氣象署（CWA）開放資料平台</li>
+        <li>環境部（MOENV）環境資料開放平臺</li>
+        <li>內政部國土測繪中心（NLSC）鄉鎮市區界線圖資</li>
+      </ul>
+    </section>
+
+    <footer>
+      天氣輕鬆查 · <a href="./app-ads.txt">app-ads.txt</a>
+    </footer>
+  </main>
+</body>
+</html>
